@@ -13,7 +13,7 @@ I am *not finished* with this project. It should still be usable at any completi
 - all woods
 - various other random blocks
 
-I should next be tackling: rock blocks.
+I should next be tackling: blocks.
 
 # How to Add / Troubleshooting
 Download the zip file and extract it. Then simply drop the extracted folder into the Minecraft "resourcepacks" folder.
