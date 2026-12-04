@@ -4,16 +4,13 @@ This project provides a Minecraft translation resource pack that works off the b
 
 I am *not finished* with this project. It should still be usable at any completion level, so feel free to use it at any point! So far, I have completed:
 
-- tools
-- mobs
-- most of the subtitles involving mobs
-- colors
-- all advancements
+- tools & weapons
+- mobs and most of their associated subtitles
+- all blocks
+- all advancements, both titles and descriptions
 - biomes
-- all woods
-- various other random blocks
 
-I should next be tackling: blocks.
+I should next be tackling: items.
 
 # How to Add / Troubleshooting
 Download the zip file and extract it. Then simply drop the extracted folder into the Minecraft "resourcepacks" folder.
