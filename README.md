@@ -9,8 +9,20 @@ I am *not finished* with this project. It should still be usable at any completi
 - all blocks
 - all advancements, both titles and descriptions
 - biomes
+- items
 
-I should next be tackling: items.
+To be done:
+- containers
+- createWorld
+- dataPack
+- death messages
+- effects
+- enchantments
+- entities
+- GUI
+- options
+- stats
+- subtitles
 
 # How to Add / Troubleshooting
 Download the zip file and extract it. Then simply drop the extracted folder into the Minecraft "resourcepacks" folder.
