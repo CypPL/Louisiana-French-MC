@@ -16,7 +16,7 @@ To be done:
 - createWorld
 - dataPack
 - death messages
-- effects
+- effects / potions
 - enchantments
 - entities
 - GUI
