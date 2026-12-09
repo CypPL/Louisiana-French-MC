@@ -12,12 +12,9 @@ I am *not finished* with this project. It should still be usable at any completi
 - items
 
 To be done:
-- containers
 - createWorld
 - dataPack
 - death messages
-- effects / potions
-- enchantments
 - entities
 - GUI
 - options
