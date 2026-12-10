@@ -26,7 +26,7 @@ To be done:
 # How to Add / Troubleshooting
 Download the zip file and extract it. Then simply drop the extracted folder into the Minecraft "resourcepacks" folder.
 
-You will know that it is working if the button for singleplayer says "Partie solo :)" with a smiley face (this is a temporary check to make it quicker to verify).
+You will know that it is working if the button for singleplayer says "Seul joueur".
 
 If it is not working, first ensure that your in-game language is set to "Français (Canada)". Then make sure that sitting inside of the "/minecraft/resourcepacks" folder is a folder called something like "Louisiana French", and within that there are two (2) things: pack.mcmeta and a folder called "assets" (with its proper contents). It must follow this exact set-up to work.
 
