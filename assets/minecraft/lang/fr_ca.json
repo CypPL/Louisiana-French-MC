@@ -1338,6 +1338,7 @@
     "menu.custom_options.tooltip": "Remarque : les options personnalisées sont fournies par du contenu et/ou des serveurs tiers.\nManipule avec précaution!",
     "menu.custom_screen_info.tooltip": "Ceci est un écran personnalisé. Clique ici pour en savoir plus.",
     "menu.disconnect": "Déconnecter",
+    "menu.multiplayer": "Quelques joueurs",
     "menu.multiplayerOptions.network.lan.tooltip": "Les joueurs sur le même réseau peuvent te rejoindre.",
     "menu.multiplayerOptions.network.off.tooltip": "Personne peut te rejoindre.",
     "menu.multiplayerOptions.network.online.tooltip": "Tes amis en ligne peuvent te rejoindre.",
