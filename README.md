@@ -10,6 +10,9 @@ I am *not finished* with this project. It should still be usable at any completi
 - all advancements, both titles and descriptions
 - biomes
 - items
+- death messages
+- containers
+- enchantments / effects / potions (conservatively)
 
 To be done:
 - createWorld
