@@ -14,7 +14,6 @@ I am *not finished* with this project. It should still be usable at any completi
 To be done:
 - createWorld
 - dataPack
-- death messages
 - entities
 - GUI
 - options
